@@ -1,0 +1,3 @@
+basically in this u should wannt to first cd backend 
+and then run command on terminal that is node script.js
+and then npm run dev
