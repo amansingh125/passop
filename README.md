@@ -1,21 +1,54 @@
 <<<<<<< HEAD
-# React + Vite
+# PassOP - Password Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+PassOP is a full-stack Password Manager built during the Sigma Web Development Course by CodeWithHarry. The application allows users to securely store, manage, edit, and delete website credentials from a simple and responsive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add website credentials
+- Save website URLs, usernames, and passwords
+- Edit existing entries
+- Delete saved credentials
+- Show/Hide password functionality
+- Copy credentials with one click
+- Real-time notifications using React Toastify
+- Responsive user interface
+- MongoDB database integration
+- REST API with Node.js and Express.js
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# passop
-PassOP is a full-stack Password Manager developed during CodeWithHarry's Sigma Web Development Course. It enables users to save, edit, and delete website credentials securely. Built with React.js, Node.js, Express.js, and MongoDB, the application offers a responsive interface and efficient password management with complete CRUD functionality.
+- React.js
+- Vite
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- React Toastify
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB
+
+## Project Structure
+
+```text
+passop/
+├── src/
+├── public/
+├── backand/
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+├── package.json
+└── README.md
+
+Learning Outcomes:
+
+This project helped me understand React components, state management, CRUD operations, REST APIs, backend development with Express.js, and database integration using MongoDB.
 >>>>>>> dd26c260867a5c67c6f469f9aae1af51e5027526
