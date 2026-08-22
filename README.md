@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# passop
+PassOP is a full-stack Password Manager developed during CodeWithHarry's Sigma Web Development Course. It enables users to save, edit, and delete website credentials securely. Built with React.js, Node.js, Express.js, and MongoDB, the application offers a responsive interface and efficient password management with complete CRUD functionality.
+>>>>>>> dd26c260867a5c67c6f469f9aae1af51e5027526
