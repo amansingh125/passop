@@ -37,7 +37,7 @@ PassOP is a full-stack Password Manager built during the Sigma Web Development C
 
 ## Project Structure
 
-```text
+: text
 passop/
 ├── src/
 ├── public/
